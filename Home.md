@@ -1,6 +1,6 @@
-* [入门]()  
-* [使用指南]()
-* [文档]()
+* [入门](https://github.com/CCEMT/Emilia-NodeEditor/wiki/Introduction)  
+* [使用指南](https://github.com/CCEMT/Emilia-NodeEditor/wiki/Operating-Guide)
+* [文档](https://github.com/CCEMT/Emilia-NodeEditor/wiki/Document)
 * 示例：  
 [Statescript](https://github.com/CCEMT/Emilia-Statescript)：类守望先锋实现  
 [SpineAnimation](https://github.com/CCEMT/Emilia-SpineAnimator):Spine的状态机编辑器  
