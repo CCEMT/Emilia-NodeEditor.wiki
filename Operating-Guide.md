@@ -120,7 +120,7 @@ public class TestGraphPanelHandle : GraphPanelHandle<TestAsset>
     public override void LoadPanel(GraphPanelSystem system)
     {
         //打开停靠在边缘的面板
-        system.OpenDockPanel<TestToolbarView>(20, GraphDockPosition.Top);//宽度为20，设置停靠位置为顶部(Top)
+        system.OpenDockPanel<TestToolbarView>(20, GraphDockPosition.Top);//高度为20，设置停靠位置为顶部(Top)
     }
 }
 ~~~
