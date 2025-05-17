@@ -45,7 +45,8 @@ public abstract class EditorFlowAsset : EditorUniversalGraphAsset
 通过继承CreateNodeHandle进行实现
 
 ~~~csharp
-public class TestCreateNodeHandle : CreateNodeHandle<TestAsset>//指定运行时节点类型
+[EditorHandle(typeof(TestAsset))]//指定运行时节点类型
+public class TestCreateNodeHandle : CreateNodeHandle
 {
     protected object _userData;
     protected string _path;
@@ -77,7 +78,8 @@ public class TestCreateNodeHandle : CreateNodeHandle<TestAsset>//指定运行时
 继承GraphPanelHandle来控制界面的加载
 
 ~~~csharp
-public class TestGraphPanelHandle : GraphPanelHandle<TestAsset>
+[EditorHandle(typeof(TestAsset))]
+public class TestGraphPanelHandle : GraphPanelHandle
 {
     public override void LoadPanel(GraphPanelSystem system)
     {
@@ -142,7 +144,8 @@ public class TestAsset : EditorUniversalGraphAsset
 ### 层级栏
 
 ~~~csharp
-public class TestGraphPanelHandle : GraphPanelHandle<TestAsset>
+[EditorHandle(typeof(TestAsset))]
+public class TestGraphPanelHandle : GraphPanelHandle
 {
     public override void LoadPanel(GraphPanelSystem system)
     {
@@ -154,7 +157,8 @@ public class TestGraphPanelHandle : GraphPanelHandle<TestAsset>
 ### 小地图
 
 ~~~csharp
-public class TestGraphPanelHandle : GraphPanelHandle<TestAsset>
+[EditorHandle(typeof(TestAsset))]
+public class TestGraphPanelHandle : GraphPanelHandle
 {
     public override void LoadPanel(GraphPanelSystem system)
     {
@@ -194,10 +198,4 @@ public class TestOperateMenuHandle : OperateMenuHandle<TestAsset>
         smartValue.operateMenu.actionInfoCache.Add(actionInfo);
     }
 }
-~~~
-
-## 布局
-
-~~~csharp
-LayoutUtility.RunLayout(EditorGraphView)
 ~~~
