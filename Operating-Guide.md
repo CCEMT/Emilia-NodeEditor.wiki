@@ -187,7 +187,8 @@ public class TestAsset : EditorUniversalGraphAsset
 ### 方法2：继承OperateMenuHandle
 
 ~~~csharp
-public class TestOperateMenuHandle : OperateMenuHandle<TestAsset>
+[EditorHandle(typeof(TestAsset))]
+public class TestOperateMenuHandle : OperateMenuHandle
 {
     public override void InitializeCache()
     {
