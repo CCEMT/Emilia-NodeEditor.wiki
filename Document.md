@@ -24,29 +24,7 @@ maxLoadTimeMs：每帧的最大加载间隔
 fastUndo：快速撤销(为false时每次撤销全部重新加载)  
 zoomSize：Graph的缩放大小  
 
-**EditorHandle**  
-
-当继承EditorHandle时当重新一个函数时想调用上一个handle的函数时则直接调用baes实现
-
-~~~csharp
-public class BehaviorTreeCreateNodeMenuHandle : CreateNodeMenuHandle<EditorBehaviorTreeAsset>
-{
-    private EditorBehaviorTreeAsset behaviorTreeAsset;
-
-    public override void InitializeCache()
-    {
-        base.InitializeCache();//调用上一个Handle的实现
-
-        behaviorTreeAsset = smartValue.graphAsset as EditorBehaviorTreeAsset;
-
-        ...
-    }
-
-    ...
-}
-~~~
-
-**IGraphHandle**  
+**GraphHandle**  
 
 继承GraphHandle后可重写有关生命周期的函数  
 OnLoadBefore：加载资产前  
